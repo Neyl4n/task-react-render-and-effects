@@ -1,0 +1,19 @@
+﻿node.exe : PASS src/Effects.test.tsx
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/Effects.test.tsx:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Эффекты
+    √ Компонент отображает последнее сообщение (26 ms)
+    √ Компонент сбрасывает последнее сообщение после изменения источника (6 ms)
+    √ Компонент реагирует на события после изменения источника (5 ms)
+    √ Компонент не реагирует на события другого источника (5 ms)
+    √ Компонент не подписывается 2 раза на один и тот же источник (4 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       5 passed, 5 total
+Snapshots:   0 total
+Time:        3.265 s
+Ran all test suites.
